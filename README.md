@@ -79,35 +79,20 @@ I enjoy understanding how systems work behind the scenes — from Linux servers 
 
 ## 🚀 Featured Projects
 
-### 🐳 1. Multi-Container Application
+<div align="center">
 
-Building and deploying a multi-container application using Docker and Docker Compose.
+| Project | Technologies | Repository |
+|:--|:--|:--:|
+| **Containerized Todo Application** | Docker, Docker Compose, Node.js, React, MongoDB, Nginx, GitLab CI/CD | [Explore](https://github.com/md-faizan-repo/todo-api-docker) |
+| **Jenkins Shared Libraries** | Jenkins, Groovy, CI/CD | [Explore](https://github.com/md-faizan-repo/jenkins-shared-libraries) |
+| **Kubernetes Starter** | Kubernetes, YAML, Helm, RBAC, storage, networking | [Explore](https://github.com/md-faizan-repo/kubestarter) |
+| **Node Todo CI/CD** | Node.js, CI/CD | [Explore](https://github.com/md-faizan-repo/node-todo-cicd) |
+| **Docker Fundamentals** | Docker, Dockerfile | [Explore](https://github.com/md-faizan-repo/docker-basic-dockerfile) |
+| **DevOps Projects Collection** | DevOps practice projects and documentation | [Explore](https://github.com/md-faizan-repo/DevOps-Projects) |
 
-**Technologies:** Docker, Docker Compose, Node.js, MySQL, Nginx
+</div>
 
-### ⚙️ 2. CI/CD Automation with GitLab Runner
-
-Configured a self-hosted GitLab Runner using a Shell executor and automated Docker image builds.
-
-**Technologies:** GitLab CI, GitLab Runner, Linux, Docker
-
-### 🔧 3. Jenkins CI/CD Pipeline
-
-Worked with Jenkins pipelines, GitHub webhooks, application builds, and deployment troubleshooting.
-
-**Technologies:** Jenkins, Git, GitHub, Linux
-
-### 🖥️ 4. Proxmox Virtualization Home Lab
-
-Building a multi-VM infrastructure lab to practice virtualization, Linux administration, storage, and networking.
-
-**Technologies:** Proxmox VE, Debian, Ubuntu, LVM, Networking
-
-### ☸️ 5. Kubernetes & Monitoring
-
-Exploring container orchestration, application deployments, GitOps, and infrastructure monitoring.
-
-**Technologies:** Kubernetes, ArgoCD, Prometheus, Grafana
+> **Project status:** The Containerized Todo Application repository documents a multi-service application and a GitLab CI/CD deployment workflow. Other repositories are presented as code, learning resources, or practice collections according to their contents.
 
 ---
 
@@ -160,11 +145,13 @@ DevSecOps & Cloud Security
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=md-faizan-repo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-faizan-repo&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=md-faizan-repo&theme=tokyonight&hide_border=true" />
+<a href="https://github-readme-stats.vercel.app/api?username=md-faizan-repo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=md-faizan-repo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+</a>
+<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=md-faizan-repo&layout=compact&theme=tokyonight&hide_border=true">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-faizan-repo&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</a>
+<img width="90%" src="https://streak-stats.demolab.com?user=md-faizan-repo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
