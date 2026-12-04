@@ -1,180 +1,190 @@
+<!--
+  Mohammed Faizan | DevOps Engineering Portfolio
+  Focus: Infrastructure, Automation, CI/CD and Security
+-->
 
-<!-- =====================================================
-     MOHAMMED FAIZAN - GITHUB PROFILE README
-     Focus: DevOps | Infrastructure | Security
-====================================================== -->
-
-<!-- Animated Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=220&section=header&text=MOHAMMED%20FAIZAN&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=System%20Administrator%20%7C%20DevOps%20Enthusiast&descAlignY=55&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,45:312E81,100:0891B2&height=230&section=header&text=MOHAMMED%20FAIZAN&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=DEVOPS%20ENGINEER%20%7C%20INFRASTRUCTURE%20%26%20AUTOMATION&descAlignY=55&descSize=16" width="100%" alt="Mohammed Faizan - DevOps Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Reliable+Infrastructure;Automating+with+DevOps+Tools;Exploring+Cloud+Native+Technologies;Learning+DevSecOps+%26+Infrastructure+Security" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=Engineering+Reliable+Infrastructure;Automating+CI%2FCD+Delivery+Pipelines;Building+Containerized+Applications;Operating+Linux+%26+Virtualized+Environments;Applying+Security+Across+the+Delivery+Lifecycle" alt="DevOps engineering focus" />
+
+<p>
+  <a href="https://github.com/md-faizan-repo"><img src="https://img.shields.io/badge/GitHub-md--faizan--repo-181717?style=flat-square&logo=github" alt="GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/mfaizan1999"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn profile" /></a>
+  <img src="https://img.shields.io/badge/Focus-DevOps%20%7C%20Infrastructure%20%7C%20Security-0891B2?style=flat-square" alt="Professional focus" />
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 DevOps Engineering Profile
 
-Hello! I'm **Mohammed Faizan**, a System Administrator working towards becoming a DevOps Engineer.
+I'm **Mohammed Faizan**, a DevOps-focused infrastructure engineer with a professional foundation in **System Administration** and hands-on experience building, configuring, and troubleshooting infrastructure and delivery workflows.
 
-My professional journey is rooted in IT infrastructure, system administration, troubleshooting, and deployment support.
+I work across the path from infrastructure to application delivery: Linux environments, networking, virtualization, containers, CI/CD automation, deployment validation, and operational troubleshooting.
 
-I enjoy understanding how systems work behind the scenes — from Linux servers and networking to containers, automation, and CI/CD pipelines.
+My approach is practical: understand the system, automate repeatable work, make deployments predictable, and build security into the workflow.
 
-### 🎯 My Professional Focus
+**Professional background:** System Administration  
+**Engineering focus:** DevOps, Infrastructure Automation, CI/CD, Containerization, and Infrastructure Security
 
-- 🖥️ System Administration and Linux Infrastructure
-- 🐳 Docker and Containerization
-- ⚙️ CI/CD Automation using Jenkins and GitLab CI
-- 🌐 Networking, DNS, Firewalls and Virtualization
-- 🔐 Infrastructure Security and DevSecOps
-- ☸️ Kubernetes and Cloud-Native Technologies
+## ⚙️ Engineering Focus
 
-### 🔭 Currently Working On
+| Domain | What I work on |
+|:--|:--|
+| **Infrastructure & Linux** | Linux administration, Ubuntu, Debian, virtualization, storage, services, and troubleshooting |
+| **Containers** | Docker images, Dockerfiles, multi-container applications, Compose, networks, volumes, and health checks |
+| **CI/CD & Automation** | GitLab CI, self-hosted GitLab Runner, Jenkins pipelines, Git, GitHub Actions, and deployment workflows |
+| **Networking** | DNS, private networking, firewalls, reverse proxies, ports, and connectivity troubleshooting |
+| **Security & Reliability** | CI/CD secret handling, SSH host verification, TLS configuration, non-root containers, and health validation |
+| **Cloud-Native Operations** | Kubernetes fundamentals, deployments, services, Helm, GitOps concepts, and monitoring in lab/practice environments |
 
-- Building practical DevOps projects.
-- Improving my Linux and infrastructure administration skills.
-- Automating application deployment using CI/CD.
-- Developing a multi-service application using Docker.
-- Exploring Kubernetes, monitoring, and DevSecOps practices.
-
----
-
-## 🛠️ Technical Skills
-
-### 🖥️ Operating Systems & Infrastructure
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-
-### 🐳 Containers & Orchestration
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-### ⚙️ CI/CD & Version Control
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-### 📊 Monitoring & Observability
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-### 🌐 Networking & Security
-
-![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
----
-
-## 🚀 Featured Projects
+## 🧰 Technology Stack
 
 <div align="center">
 
-| Project | Technologies | Repository |
-|:--|:--|:--:|
-| **Containerized Todo Application** | Docker, Docker Compose, Node.js, React, MongoDB, Nginx, GitLab CI/CD | [Explore](https://github.com/md-faizan-repo/todo-api-docker) |
-| **Jenkins Shared Libraries** | Jenkins, Groovy, CI/CD | [Explore](https://github.com/md-faizan-repo/jenkins-shared-libraries) |
-| **Kubernetes Starter** | Kubernetes, YAML, Helm, RBAC, storage, networking | [Explore](https://github.com/md-faizan-repo/kubestarter) |
-| **Node Todo CI/CD** | Node.js, CI/CD | [Explore](https://github.com/md-faizan-repo/node-todo-cicd) |
-| **Docker Fundamentals** | Docker, Dockerfile | [Explore](https://github.com/md-faizan-repo/docker-basic-dockerfile) |
-| **DevOps Projects Collection** | DevOps practice projects and documentation | [Explore](https://github.com/md-faizan-repo/DevOps-Projects) |
+**Infrastructure & Operating Systems**
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,proxmox" alt="Linux, Ubuntu, Debian, Bash and Proxmox" />
+
+**Containers & Delivery Automation**
+
+<img src="https://skillicons.dev/icons?i=docker,nginx,git,github,gitlab,jenkins" alt="Docker, Nginx, Git, GitHub, GitLab and Jenkins" />
+
+**Cloud-Native & Observability**
+
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,prometheus,grafana" alt="Kubernetes, Terraform, Ansible, Prometheus and Grafana" />
 
 </div>
 
-> **Project status:** The Containerized Todo Application repository documents a multi-service application and a GitLab CI/CD deployment workflow. Other repositories are presented as code, learning resources, or practice collections according to their contents.
+<sub>Tool logos represent technologies in my project and lab work; they are not a claim of equal production-level experience with every tool.</sub>
 
----
+## 🚀 Selected DevOps & Infrastructure Work
 
-## 🧪 My Home Lab
+### 1. Containerized Todo Application — CI/CD Deployment
 
-I believe practical learning is the best way to understand infrastructure.
+A multi-service application used to practise containerization and an end-to-end delivery workflow.
 
-My lab environment includes:
+- React frontend, Node.js/Express API, and MongoDB.
+- Separate Docker images coordinated with Docker Compose.
+- Nginx reverse proxy for frontend and API traffic.
+- GitLab CI pipeline for tests, image build/publish, and Beta deployment over SSH.
+- Deployment validation through Nginx checks and application health probes.
+- Security-conscious configuration including CI variables for secrets, SSH host verification, and a non-root API container.
 
-- Proxmox VE virtualization platform.
-- Debian and Ubuntu virtual machines.
-- Linux server administration.
-- LVM and storage management.
-- Docker and containerized applications.
-- Private DNS and networking experiments.
-- CI/CD automation environments.
+**Stack:** Docker · Docker Compose · Node.js · React · MongoDB · Nginx · GitLab CI/CD
 
----
+<p><a href="https://github.com/md-faizan-repo/todo-api-docker"><img src="https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Containerized Todo Application" /></a></p>
 
-## 📚 Current Learning Roadmap
+### 2. Jenkins Shared Libraries
 
-```text
-Linux & System Administration
-           |
-           v
-Networking & Infrastructure
-           |
-           v
-Git & Bash Automation
-           |
-           v
-Docker & Containerization
-           |
-           v
-CI/CD Automation
-           |
-           v
-Kubernetes & GitOps
-           |
-           v
-Monitoring & Observability
-           |
-           v
-DevSecOps & Cloud Security
-```
+A repository dedicated to Jenkins shared-library work and reusable pipeline automation.
 
----
+**Stack:** Jenkins · Groovy · CI/CD
 
-## 📊 GitHub Statistics
+<p><a href="https://github.com/md-faizan-repo/jenkins-shared-libraries"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Jenkins Shared Libraries" /></a></p>
+
+### 3. Proxmox Virtualization & Infrastructure Lab
+
+A self-managed environment for building and operating virtual infrastructure.
+
+- Proxmox VE host with a 12th-generation Intel Core i3, 32 GB RAM, a 256 GB system SSD, and 3 TB HDD storage.
+- Debian and Ubuntu virtual machines for Linux administration and service deployment.
+- LVM and storage-management practice.
+- Private DNS experiments using Technitium DNS.
+- Lab networking for Docker, CI/CD runners, and infrastructure services.
+
+**Stack:** Proxmox VE · Linux · Debian · Ubuntu · LVM · DNS · Networking
+
+### 4. Docker Fundamentals
+
+A focused Dockerfile project demonstrating a minimal Alpine-based image and container execution.
+
+**Stack:** Docker · Dockerfile · Alpine Linux
+
+<p><a href="https://github.com/md-faizan-repo/docker-basic-dockerfile"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Docker Fundamentals" /></a></p>
+
+### 5. GitHub Actions Deployment Workflow
+
+A static-site deployment repository demonstrating an automated GitHub Pages publishing workflow triggered by changes to the site.
+
+**Stack:** Git · GitHub Actions · GitHub Pages
+
+<p><a href="https://github.com/md-faizan-repo/my-portfolio"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Actions Deployment" /></a></p>
+
+### 6. Kubernetes Practice Repository
+
+A collection of Kubernetes notes, example manifests, and setup references covering workloads, services, configuration, storage, networking, RBAC, Helm, and deployment strategies.
+
+**Stack:** Kubernetes · YAML · Helm · RBAC
+
+<p><a href="https://github.com/md-faizan-repo/kubestarter"><img src="https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kubernetes Starter" /></a></p>
+
+## 🔐 Security & Operational Practices
+
+I pay attention to the operational and security details that make infrastructure dependable:
+
+- **Least privilege:** run application containers as a non-root user where practical.
+- **Secrets management:** keep credentials out of source code and pass deployment secrets through CI/CD variables.
+- **Secure remote deployment:** use SSH keys with strict host-key verification.
+- **Transport security:** configure HTTPS/TLS at the reverse-proxy layer and validate the endpoint.
+- **Network exposure:** avoid publishing internal services such as databases unnecessarily.
+- **Operational checks:** validate configuration, inspect logs, check service health, and verify deployment results.
+
+These practices are reflected in the configuration and documentation of my containerized application project.
+
+## 🖥️ Infrastructure Lab Snapshot
+
+~~~text
+Proxmox VE Host
+|
++-- Debian / Ubuntu VMs
+|   +-- Linux administration
+|   +-- DNS and network services
+|   +-- Docker and Compose workloads
+|
++-- CI/CD Environment
+|   +-- GitLab Runner
+|   +-- Docker image builds
+|   +-- Deployment practice
+|
++-- Storage & Networking
+    +-- LVM and virtual disks
+    +-- Private DNS
+    +-- VM and container networking
+~~~
+
+## 📈 Engineering Principles
+
+- **Automate repeatable work** instead of relying on manual steps.
+- **Build observable deployments** with logs, health checks, and clear validation.
+- **Keep infrastructure reproducible** through version-controlled configuration.
+- **Secure the delivery path** from source control and CI secrets to remote deployment.
+- **Troubleshoot systematically** across Linux, networking, containers, and application layers.
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-<a href="https://github-readme-stats.vercel.app/api?username=md-faizan-repo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=md-faizan-repo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-</a>
-<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=md-faizan-repo&layout=compact&theme=tokyonight&hide_border=true">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-faizan-repo&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=md-faizan-repo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-faizan-repo&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 <img width="90%" src="https://streak-stats.demolab.com?user=md-faizan-repo&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
----
-
-## 🤝 Connect With Me
+## 🤝 Connect
 
 <div align="center">
 
-<a href="https://github.com/md-faizan-repo">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<a href="https://github.com/md-faizan-repo"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/mfaizan1999"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-<a href="https://www.linkedin.com/in/mfaizan1999">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+### Building reliable systems. Automating delivery. Securing infrastructure.
 
 </div>
 
 <div align="center">
-
-### "Learn by building. Improve by automating. Secure by design."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:0F172A&height=100&section=footer" width="100%" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,55:312E81,100:090E1A&height=110&section=footer" width="100%" alt="Footer banner" />
 </div>
