@@ -79,86 +79,104 @@ CI/CD secret handling, SSH host verification, TLS configuration, non-root contai
 </tr>
 </table>
 
-## 🚀 Featured Projects
+## 🚀 Technical Projects
+
+The projects below follow the same titles and scope as my CV. Repository links are included only where the linked repository contains relevant work. I do not use unrelated forks as evidence of my own implementation.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🐳 Containerized Todo Application
+### 🖥️ 1. Proxmox Virtualization and Infrastructure Lab
 
-A multi-service application with a React frontend, Node.js API, and MongoDB.
+**Technologies:** Proxmox VE · Debian · Ubuntu · Linux · LVM · SSH · DNS · GitLab Runner
 
-- Separate frontend and API Docker images
-- Docker Compose orchestration
-- Nginx reverse proxy
-- GitLab CI test, build, publish, and Beta deployment workflow
-- SSH and application health validation
+- Built a multi-VM lab on Proxmox VE and deployed Debian and Ubuntu virtual machines.
+- Configured LVM-backed VM storage and practised Linux administration, SSH, networking, and private DNS.
+- Deployed a dedicated GitLab Runner VM for CI/CD job execution and explored infrastructure resource management.
 
-**Stack:** Docker · React · Node.js · MongoDB · Nginx · GitLab CI/CD
-
-<a href="https://github.com/md-faizan-repo/todo-api-docker">View project →</a>
+<sub>Project documentation is not yet published as a standalone public repository.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Jenkins Shared Libraries
+### 🐳 2. Multi-Container Application Using Docker Compose
 
-A repository for Jenkins shared-library and pipeline automation work.
+**Technologies:** Docker · Docker Compose · MySQL · Flask · Linux
 
-**Stack:** Jenkins · Groovy · CI/CD
+- Developed a multi-container application with application and database services on dedicated Docker networks.
+- Implemented persistent Docker volumes, service health checks, and container dependencies; tested data persistence.
 
-<a href="https://github.com/md-faizan-repo/jenkins-shared-libraries">View repository →</a>
+<sub>The matching Flask + MySQL project repository is not currently published on this GitHub profile.</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ☸️ Kubernetes Practice & Reference
+### 🌐 3. Web Application Deployment Using Nginx and MySQL
 
-Kubernetes guides and examples covering workloads, services, configuration, storage, networking, RBAC, Helm, and deployment strategies.
+**Technologies:** Docker · Nginx · MySQL · Docker Compose
 
-**Stack:** Kubernetes · YAML · Helm · RBAC
+- Worked on containerized web application deployment, configuring Nginx as the web server and MySQL as the database.
+- Practised container communication, service configuration, and deployment troubleshooting.
 
-<a href="https://github.com/md-faizan-repo/kubestarter">View repository →</a>
+<sub>A matching public source repository is not currently published on this GitHub profile.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🐧 Dockerfile Fundamentals
+### 🔄 4. CI/CD Pipeline Using GitLab Runner
 
-A focused Dockerfile project using Alpine Linux to build and run a minimal container image.
+**Technologies:** GitLab CI/CD · GitLab Runner · Docker · Git · Linux
 
-**Stack:** Docker · Dockerfile · Alpine Linux
+- Installed and configured a self-hosted GitLab Runner on Proxmox using the Shell Executor.
+- Integrated Docker image builds into pipeline jobs and troubleshot runner execution and build issues.
 
-<a href="https://github.com/md-faizan-repo/docker-basic-dockerfile">View project →</a>
+**Related pipeline evidence:** [View the GitLab CI configuration in my Containerized Todo repository](https://github.com/md-faizan-repo/todo-api-docker/blob/main/.gitlab-ci.yml).
+
+<sub>This link shows a project pipeline using the Proxmox runner tag; it is not a separate runner installation guide.</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 GitHub Actions Deployment
+### ☁️ 5. Automated Static Website Deployment Using GitHub and AWS S3
 
-A static-site deployment workflow that publishes a website to GitHub Pages when the site content is updated.
+**Technologies:** Git · GitHub · AWS S3 · GitHub Webhooks
 
-**Stack:** Git · GitHub Actions · GitHub Pages
+- Implemented an AWS S3 static website hosting workflow and explored GitHub webhook-based deployment triggers.
 
-<a href="https://github.com/md-faizan-repo/my-portfolio">View project →</a>
+<sub>The matching AWS S3 deployment repository is not currently published on this GitHub profile. My separate [GitHub Pages automation repository](https://github.com/md-faizan-repo/my-portfolio) uses GitHub Actions and GitHub Pages, not AWS S3.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 📚 DevOps Engineering Work
+### 🧩 6. Advanced Multi-Service Application — In Progress
 
-Explore additional repositories, technical notes, and practical exercises covering Linux, containers, CI/CD, and cloud-native concepts.
+**Technologies:** Docker · Docker Compose · Nginx · Node.js · Frontend and API Services
 
-<a href="https://github.com/md-faizan-repo?tab=repositories">Browse all repositories →</a>
+- Developing a multi-service application with separate frontend, API, and Nginx components.
+- Organizing modular services and exploring container configuration, service communication, and deployment workflows.
+
+<sub>Work in progress; the project repository has not yet been published.</sub>
 
 </td>
 </tr>
 </table>
+
+## 📦 Additional Published GitHub Work
+
+These are separate repositories that are available to inspect directly. They are not substitutes for the CV projects listed above.
+
+- **[Containerized Todo Application](https://github.com/md-faizan-repo/todo-api-docker)** — my own multi-service React, Node.js, and MongoDB application with Docker Compose, Nginx, and a GitLab CI/CD workflow.
+- **[GitHub Actions Static Site Deployment](https://github.com/md-faizan-repo/my-portfolio)** — my own static website workflow deployed through GitHub Pages.
+- **[Dockerfile Fundamentals](https://github.com/md-faizan-repo/docker-basic-dockerfile)** — my own small Alpine-based Dockerfile exercise.
+
+> **Repository transparency:** Forked learning/reference repositories are not presented here as original projects. I will add direct project links once the corresponding source code or sanitized documentation is published.
+
+---
 
 ## 🔐 Engineering Principles
 
