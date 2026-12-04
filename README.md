@@ -55,7 +55,7 @@ My approach is practical: understand the system, automate repeatable work, make 
 
 **Cloud-Native & Observability**
 
-<img src="https://skillicons.dev/icons?i=kubernetes,prometheus,grafana" alt="Kubernetes, Terraform, Ansible, Prometheus and Grafana" />
+<img src="https://skillicons.dev/icons?i=kubernetes,prometheus,grafana" alt="Kubernetes, Prometheus and Grafana" />
 
 </div>
 
